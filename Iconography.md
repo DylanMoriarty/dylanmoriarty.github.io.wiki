@@ -1,0 +1,3 @@
+- [https://icomoon.io](https://icomoon.io)
+- [https://thenounproject.com/](https://thenounproject.com/)
+- [https://collecticons.io/](https://collecticons.io/)
