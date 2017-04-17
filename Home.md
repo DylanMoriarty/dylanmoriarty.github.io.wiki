@@ -1,1 +1,1 @@
-Welcome to the dylanmoriarty.github.io wiki!
+These are resources I frequently use. Enjoy!
