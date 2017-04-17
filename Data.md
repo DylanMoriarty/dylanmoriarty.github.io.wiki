@@ -2,7 +2,7 @@
 - [http://www.data.gov/](http://www.data.gov/)
 
 ## Geospatial Data
-### Shapefiles, Geojsons, etc.
+**Shapefiles, Geojsons, etc.**
 
 - [Natural Earth Data](http://www.naturalearthdata.com/): Wonderful global shapefils
 - [Overpass Turbo](https://overpass-turbo.eu/): tool to do small OSM queries
