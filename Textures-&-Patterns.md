@@ -1,0 +1,2 @@
+- [Lost & Taken](https://lostandtaken.com/)
+- [Subtle Patterns](https://www.toptal.com/designers/subtlepatterns/)
