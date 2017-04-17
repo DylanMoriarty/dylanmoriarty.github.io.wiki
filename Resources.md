@@ -1,1 +1,0 @@
-This is a collection of references and data that I frequently use.
